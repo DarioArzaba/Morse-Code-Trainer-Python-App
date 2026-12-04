@@ -15,8 +15,8 @@ To run the python script:
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/DarioArzaba/MorseCodeDesktop
-   cd MorseCodeDesktop
+   git clone https://github.com/DarioArzaba/Morse-Code-Trainer-Python-App
+   cd Morse-Code-Trainer-Python-App
    ```
 2. Install python requirements
    ```sh
